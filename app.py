@@ -11,9 +11,7 @@ ticker = st.sidebar.text_input(
 fig = plot_price(ticker)
 st.plotly_chart(fig)
 
-
 draft.py
-
 
 from functions.white_noise import white_noise
 import plotly.express as px
